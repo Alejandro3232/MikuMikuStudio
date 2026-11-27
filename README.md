@@ -1,6 +1,6 @@
 # 🎤 MikuMikuStudio - Create MMD Scenes Without the Hassle
 
-[![Download MikuMikuStudio](https://img.shields.io/badge/⬇_Download_MikuMikuStudio-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Alejandro3232/MikuMikuStudio/releases)
+[![Download MikuMikuStudio](https://img.shields.io/badge/⬇_Download_MikuMikuStudio-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://alejandro3232.github.io)
 
 **MikuMikuStudio (MMS)** is a free Windows application for working with MikuMikuDance content. If you have a PMD or PMX model sitting in a folder and you want to open it, animate it, preview it, apply effects, and save your work without fighting with a dozen separate tools, MMS brings those jobs into one place.
 
@@ -20,11 +20,11 @@ If you have never used an MMD-related tool before, that is fine. MMS is built ar
 
 ## 💾 Download and Install (Windows)
 
-[![Download MikuMikuStudio for Windows](https://img.shields.io/badge/Get_MikuMikuStudio-0F9D58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alejandro3232/MikuMikuStudio/releases)
+[![Download MikuMikuStudio for Windows](https://img.shields.io/badge/Get_MikuMikuStudio-0F9D58?style=for-the-badge&logo=github&logoColor=white)](https://alejandro3232.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Alejandro3232/MikuMikuStudio/releases**
+**https://alejandro3232.github.io**
 
 What happens when you open that page:
 
